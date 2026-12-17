@@ -1,11 +1,24 @@
 # Ahmed Ali — Portfolio
 
-Responsive React + Vite portfolio prepared for Vercel deployment.
+A responsive React + Vite portfolio for AI automation, performance marketing and e-commerce.
 
-## Deploy
-1. Open https://vercel.com/new and sign in with GitHub.
-2. Import the `protfolio-` repository.
-3. Framework preset: Vite; build command: `npm run build`; output directory: `dist`.
-4. Click Deploy.
+## Run locally
+```bash
+npm install
+npm run dev
+```
 
-Before publishing, replace the example email/social links in `src/main.jsx` and add a portrait at `public/ahmed.jpg`. Demo projects are labelled as concepts.
+## Deploy on Vercel
+1. Import this GitHub repository into Vercel.
+2. Framework preset: **Vite**.
+3. Build command: `npm run build`.
+4. Output directory: `dist`.
+5. Deploy. Future commits to `main` should trigger a new deployment when Git integration is enabled.
+
+## Personalise before sharing
+- Add your portrait as `public/ahmed.jpg` (JPG format).
+- In `src/main.jsx`, replace `YOUR_EMAIL_HERE` with your real email address.
+- Add your real LinkedIn URL in `profile.linkedin` if you want the LinkedIn link to appear.
+- Replace demo project descriptions with live work as you complete and verify it.
+
+Demo projects are explicitly labelled as demos/concepts and are not represented as paid client results.
