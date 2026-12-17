@@ -1,0 +1,1 @@
+Add your portrait image to this folder and name the file ahmed.jpg. The website will display it automatically at /ahmed.jpg.
